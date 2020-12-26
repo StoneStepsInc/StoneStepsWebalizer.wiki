@@ -4,11 +4,11 @@ Stone Steps Webalizer is a fork of The Webalizer, originally developed by Bradfo
 
 ## Issues
 
-If you have a GitHub account, you can create issues here on GitHub:
+If you have a GitHub account, issues may be reported on GitHub:
 
 https://github.com/StoneStepsInc/StoneStepsWebalizer/issues
 
-Issues can also be created without an account on BitBucket:
+Issues may also be reported without any account on BitBucket:
 
 [https://bitbucket.org/StoneStepsInc/stonestepswebalizer/issues](https://bitbucket.org/StoneStepsInc/stonestepswebalizer/issues?status=new&status=open)
 
