@@ -2,8 +2,27 @@ Stone Steps Webalizer is a fast command line application for web server and web 
 
 Stone Steps Webalizer is a fork of The Webalizer, originally developed by Bradford L. Barrett in 1997.
 
-Stone Steps Webalizer build pipelines, agile boards and Wiki are maintained in Azure DevOps:
+## Issues
 
-https://dev.azure.com/StoneSteps/Stone%20Steps%20Webalizer/
+If you have a GitHub account, you can create issues here on GitHub:
 
-Source repository, issue tracking and releases are maintained here on GitHub.
+https://github.com/StoneStepsInc/StoneStepsWebalizer/issues
+
+Issues can be created without an account on BitBucket:
+
+[https://bitbucket.org/StoneStepsInc/stonestepswebalizer/issues](
+https://bitbucket.org/StoneStepsInc/stonestepswebalizer/issues?status=new&status=open)
+
+Both locations are intended for reporting issues and initial discussions.
+Issues that are being worked on are tracked in Azure DevOps:
+
+https://dev.azure.com/StoneSteps/Stone%20Steps%20Webalizer/_workitems
+
+## Development Builds
+
+Development builds are produced by Azure DevOps build pipelines:
+
+https://dev.azure.com/StoneSteps/Stone%20Steps%20Webalizer/_build
+
+Platform-specific development binaries are available as artifacts in
+Azure DevOps pipeline builds, in the section titled _Related_.
